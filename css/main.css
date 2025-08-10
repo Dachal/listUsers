@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div.search{
+    box-shadow: 4px 4px black;
+    border: solid black;
+    border-radius: 15px;
+}
+div.search > button{
+    border: none;
+    outline: none;
+}
+div.sinfo{
+    border: solid black;   
+}
+div.sinfo > input{
+    width: 200px;
+    height: 40px;
+    border: solid black;
+    outline:none;
+    border-radius: 15px;
+}
+div.add > input{
+    width: 200px;
+    height: 30px;
+    border: solid black;
+    outline:none;
+    border-radius: 10px;
+}
+div.box {
+    border: 2px solid black !important;
+    margin: 40px;
+}
+div.add > #add-name{
+   margin-right: 65px;
+}
+div.add > #add-nationalCode{
+    margin-right: 35px;
+}
+div.addt{
+    border-bottom: solid black;
+}
